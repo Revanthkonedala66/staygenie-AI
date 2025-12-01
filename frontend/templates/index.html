@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StayGenie-AI | GenAI-First Hotel Discovery</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <span class="logo-icon">✨</span>
+                <span class="logo-text">StayGenie-AI</span>
+                <span class="badge">GenAI-First</span>
+            </div>
+            <div class="nav-actions">
+                <button class="btn-secondary" id="resetBtn">Reset Session</button>
+                <button class="btn-secondary" id="groupPlanBtn">Group Planning</button>
+                <button class="btn-primary" id="generateHotelsBtn">Generate Hotels</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Discover Your Perfect Stay with
+                    <span class="gradient-text">AI Collaboration</span>
+                </h1>
+                <p class="hero-subtitle">
+                    The world's first GenAI-first hotel discovery platform where AI agents debate,
+                    generate data, and compose personalized travel experiences.
+                </p>
+                <div class="hero-features">
+                    <div class="feature-pill">Multi-Agent Debate</div>
+                    <div class="feature-pill">Generative Hotels</div>
+                    <div class="feature-pill">Evolving Personas</div>
+                    <div class="feature-pill">AI Trip Planning</div>
+                    <div class="feature-pill">Group Optimization</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <div class="container main-content">
+        <div class="layout-grid">
+            <!-- Left Sidebar - Persona & Status -->
+            <aside class="sidebar">
+                <div class="card">
+                    <div class="card-header">
+                        <h3>Your Travel Persona</h3>
+                    </div>
+                    <div class="card-body">
+                        <div id="personaDisplay" class="persona-display">
+                            <p class="text-muted">Start a conversation to build your persona...</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card mt-20">
+                    <div class="card-header">
+                        <h3>Meta-Orchestrator</h3>
+                    </div>
+                    <div class="card-body">
+                        <div id="routingDisplay" class="routing-display">
+                            <p class="text-muted">Processing mode will appear here...</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card mt-20">
+                    <div class="card-header">
+                        <h3>Hotel Universe</h3>
+                    </div>
+                    <div class="card-body">
+                        <div id="hotelStats" class="stats-display">
+                            <p class="text-muted">No hotels generated yet</p>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- Main Content Area -->
+            <main class="main-area">
+                <!-- Search Box -->
+                <div class="search-section">
+                    <div class="search-box">
+                        <textarea
+                            id="userQuery"
+                            placeholder="Tell me what you're looking for... (e.g., 'I need a quiet hotel for remote work in Miami with good WiFi')"
+                            rows="3"
+                        ></textarea>
+                        <button class="btn-primary btn-large" id="searchBtn">
+                            <span>Search with AI Agents</span>
+                            <span class="btn-icon">→</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Loading State -->
+                <div id="loadingState" class="loading-state" style="display: none;">
+                    <div class="loading-spinner"></div>
+                    <p class="loading-text">AI agents are collaborating...</p>
+                    <div class="loading-steps">
+                        <div class="step" id="step1">
+                            <span class="step-icon">1</span>
+                            <span>Advocate presenting choices...</span>
+                        </div>
+                        <div class="step" id="step2">
+                            <span class="step-icon">2</span>
+                            <span>Skeptic challenging recommendations...</span>
+                        </div>
+                        <div class="step" id="step3">
+                            <span class="step-icon">3</span>
+                            <span>Critic validating accuracy...</span>
+                        </div>
+                        <div class="step" id="step4">
+                            <span class="step-icon">4</span>
+                            <span>Mediator synthesizing decision...</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Results Area -->
+                <div id="resultsArea" class="results-area" style="display: none;">
+                    <!-- Debate Summary Card -->
+                    <div class="card debate-card">
+                        <div class="card-header">
+                            <h3>Multi-Agent Debate Results</h3>
+                        </div>
+                        <div class="card-body">
+                            <div class="debate-tabs">
+                                <button class="tab-btn active" data-tab="mediator">Final Recommendation</button>
+                                <button class="tab-btn" data-tab="advocate">Advocate's View</button>
+                                <button class="tab-btn" data-tab="skeptic">Skeptic's Challenge</button>
+                                <button class="tab-btn" data-tab="critic">Critic's Validation</button>
+                            </div>
+
+                            <div class="tab-content active" id="mediator-content">
+                                <div class="debate-view"></div>
+                            </div>
+                            <div class="tab-content" id="advocate-content">
+                                <div class="debate-view"></div>
+                            </div>
+                            <div class="tab-content" id="skeptic-content">
+                                <div class="debate-view"></div>
+                            </div>
+                            <div class="tab-content" id="critic-content">
+                                <div class="debate-view"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Recommended Hotels -->
+                    <div class="recommended-hotels mt-30" id="recommendedHotels">
+                        <!-- Hotels will be dynamically inserted here -->
+                    </div>
+                </div>
+
+                <!-- Empty State -->
+                <div id="emptyState" class="empty-state">
+                    <h3>Start Your AI-Powered Hotel Search</h3>
+                    <p>Describe what you're looking for, and our multi-agent system will collaborate to find your perfect stay.</p>
+                    <div class="example-queries">
+                        <p class="text-muted">Try examples like:</p>
+                        <button class="query-chip" data-query="Find me a quiet hotel for remote work with excellent WiFi">Remote work hotel</button>
+                        <button class="query-chip" data-query="I need a budget-friendly beach hotel for a family vacation">Family beach stay</button>
+                        <button class="query-chip" data-query="Looking for a romantic luxury escape in Miami">Romantic getaway</button>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 StayGenie-AI | GenAI-First Hotel Discovery Platform | COT6930 Project</p>
+            <p class="text-muted">Built with Multi-Agent AI Collaboration, Generative Data Synthesis & Intelligent Orchestration</p>
+        </div>
+    </footer>
+
+    <!-- Itinerary Modal -->
+    <div id="itineraryModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>AI-Generated Trip Itinerary</h2>
+                <button class="modal-close">&times;</button>
+            </div>
+            <div class="modal-body" id="itineraryContent">
+                <!-- Itinerary will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Group Planning Modal -->
+    <div id="groupPlanModal" class="modal">
+        <div class="modal-content" style="max-width: 900px;">
+            <div class="modal-header">
+                <h2>Group Travel Planning - Collaborative Synthesis</h2>
+                <button class="modal-close" onclick="closeGroupPlanModal()">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p class="text-muted" style="margin-bottom: 1.5rem;">
+                    Add 2-5 travelers with different preferences. Our AI agents will find Pareto optimal hotels that satisfy everyone through intelligent compromise.
+                </p>
+
+                <!-- Group Members -->
+                <div id="groupMembersList">
+                    <!-- Members will be added here -->
+                </div>
+
+                <button class="btn-secondary" onclick="addGroupMember()" style="margin-bottom: 1.5rem;">
+                    + Add Traveler
+                </button>
+
+                <button class="btn-primary btn-large" onclick="generateGroupRecommendation()" id="groupSearchBtn">
+                    Find Consensus Hotels
+                </button>
+
+                <!-- Group Results -->
+                <div id="groupResults" style="margin-top: 2rem; display: none;">
+                    <!-- Results will appear here -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/js/app.js"></script>
+</body>
+</html>

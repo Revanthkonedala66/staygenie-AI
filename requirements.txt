@@ -1,0 +1,16 @@
+# StayGenie-AI Dependencies
+
+# Web Framework
+Flask==3.0.0
+flask-cors==4.0.0
+
+# OpenAI API
+openai==1.54.4
+httpx==0.27.2
+
+# Utilities
+python-dotenv==1.0.0
+requests==2.31.0  # For API calls (Xotelo hotel API)
+
+# Development
+pytest==7.4.3

@@ -1,0 +1,640 @@
+{
+  "archetypes": [
+    {
+      "id": "remote_work_hub",
+      "name": "Remote Work Hub",
+      "description": "Perfect for digital nomads seeking a peaceful environment with excellent connectivity.",
+      "key_criteria": [
+        "wifi_quality >= 4",
+        "noise_level <= 2",
+        "has workspace amenities"
+      ]
+    },
+    {
+      "id": "budget_beach_stay",
+      "name": "Budget Beach Stay",
+      "description": "Ideal for travelers looking for affordable options with immediate beach access.",
+      "key_criteria": [
+        "base_nightly_price <= 150",
+        "beach_access",
+        "family amenities"
+      ]
+    },
+    {
+      "id": "family_resort",
+      "name": "Family Resort",
+      "description": "Perfect for families, with plenty of activities and kid-friendly amenities.",
+      "key_criteria": [
+        "family amenities",
+        "safe",
+        "various activities"
+      ]
+    },
+    {
+      "id": "luxury_romantic_escape",
+      "name": "Luxury Romantic Escape",
+      "description": "A lavish getaway for couples, featuring intimate settings and high-end services.",
+      "key_criteria": [
+        "base_nightly_price >= 300",
+        "intimate atmosphere",
+        "upscale amenities"
+      ]
+    },
+    {
+      "id": "business_traveler_base",
+      "name": "Business Traveler Base",
+      "description": "Conveniently located near business districts, equipped with meeting facilities.",
+      "key_criteria": [
+        "city_center",
+        "meeting_rooms",
+        "high wifi_quality"
+      ]
+    },
+    {
+      "id": "party_nightlife_hotspot",
+      "name": "Party/Nightlife Hotspot",
+      "description": "For those who want to enjoy the nightlife with easy access to clubs and bars.",
+      "key_criteria": [
+        "high noise_level",
+        "near entertainment",
+        "party amenities"
+      ]
+    },
+    {
+      "id": "nature_retreat",
+      "name": "Nature Retreat",
+      "description": "A tranquil escape for nature lovers, offering peaceful surroundings and great views.",
+      "key_criteria": [
+        "quiet",
+        "far_from_center",
+        "scenic amenities"
+      ]
+    },
+    {
+      "id": "budget_urban_explorer",
+      "name": "Budget Urban Explorer",
+      "description": "A cost-effective choice for travelers wanting to explore city life without breaking the bank.",
+      "key_criteria": [
+        "base_nightly_price <= 150",
+        "city_center",
+        "basic amenities"
+      ]
+    },
+    {
+      "id": "eco_friendly_stay",
+      "name": "Eco-Friendly Stay",
+      "description": "A sustainable choice for environmentally conscious travelers, featuring green practices.",
+      "key_criteria": [
+        "eco_friendly_amenities",
+        "sustainable_practices",
+        "mid_price"
+      ]
+    }
+  ],
+  "hotels": [
+    {
+      "id": "api_xotelo_miami_1",
+      "name": "Fontainebleau Miami Beach",
+      "city": "Miami",
+      "base_nightly_price": 335,
+      "amenities": [
+        "Concierge",
+        "Restaurant",
+        "Room Service",
+        "Bar"
+      ],
+      "distance_to_center_km": 5.4,
+      "description": "Fontainebleau Miami Beach is a family-friendly and historic property located in Miami. Features include Concierge, Restaurant, Room Service. Perfect for travelers seeking quality accommodations.",
+      "reviews": [
+        "Highly recommend! Family-Friendly property with great service.",
+        "Excellent stay! The hotel was family-friendly and historic.",
+        "Loved our experience here. Would definitely return!"
+      ],
+      "source": "xotelo",
+      "api_rating": 4.8,
+      "api_review_count": 1322,
+      "api_original": {
+        "name": "Fontainebleau Miami Beach",
+        "key": "xotelo_miami_1",
+        "review_summary": {
+          "rating": 4.8,
+          "count": 1322
+        },
+        "price_min": 296,
+        "price_max": 375,
+        "amenities": [
+          "Concierge",
+          "Restaurant",
+          "Room Service",
+          "Bar"
+        ],
+        "mentions": [
+          "Family-Friendly",
+          "Historic",
+          "Elegant"
+        ],
+        "latitude": 25.59287450412673,
+        "longitude": -80.26359746958596,
+        "images": [
+          "https://example.com/hotel_1_img1.jpg",
+          "https://example.com/hotel_1_img2.jpg"
+        ]
+      },
+      "wifi_quality": 4,
+      "noise_level": 2,
+      "safety_score": 5,
+      "estimation_reasoning": "The Fontainebleau Miami Beach is a high-end hotel with a strong API rating and premium pricing, suggesting good quality amenities including likely reliable wifi. The hotel is located in a popular area of Miami, which may have some noise, but the hotel style and description indicate a focus on family-friendly and quality accommodations, suggesting a quieter environment. The high rating and price point indicate a strong emphasis on safety and security, leading to a high safety score.",
+      "assigned_archetype": "family_resort",
+      "archetype_reasoning": "Fontainebleau Miami Beach is a family-friendly hotel with amenities that cater to families, such as a restaurant and room service, and it has a high safety score, making it suitable for travelers with children."
+    },
+    {
+      "id": "api_xotelo_miami_2",
+      "name": "The Setai Miami Beach",
+      "city": "Miami",
+      "base_nightly_price": 339,
+      "amenities": [
+        "Spa",
+        "Gym",
+        "Beach Access",
+        "Parking",
+        "Room Service",
+        "Bar",
+        "Concierge"
+      ],
+      "distance_to_center_km": 7.2,
+      "description": "The Setai Miami Beach is a historic and business-friendly property located in Miami. Features include Spa, Gym, Beach Access. Perfect for travelers seeking quality accommodations.",
+      "reviews": [
+        "Highly recommend! Historic property with great service.",
+        "Loved our experience here. Would definitely return!",
+        "Excellent stay! The hotel was historic and business-friendly."
+      ],
+      "source": "xotelo",
+      "api_rating": 4.9,
+      "api_review_count": 1087,
+      "api_original": {
+        "name": "The Setai Miami Beach",
+        "key": "xotelo_miami_2",
+        "review_summary": {
+          "rating": 4.9,
+          "count": 1087
+        },
+        "price_min": 212,
+        "price_max": 467,
+        "amenities": [
+          "Spa",
+          "Gym",
+          "Beach Access",
+          "Parking",
+          "Room Service",
+          "Bar",
+          "Concierge"
+        ],
+        "mentions": [
+          "Historic",
+          "Business-Friendly",
+          "Family-Friendly",
+          "Elegant"
+        ],
+        "latitude": 25.47217099843315,
+        "longitude": -80.46173092189582,
+        "images": [
+          "https://example.com/hotel_2_img1.jpg",
+          "https://example.com/hotel_2_img2.jpg"
+        ]
+      },
+      "wifi_quality": 4,
+      "noise_level": 2,
+      "safety_score": 5,
+      "estimation_reasoning": "The Setai Miami Beach is a high-end hotel with a strong API rating, indicating good quality amenities including likely reliable wifi. The location is in a busy area, but the hotel is designed for relaxation, suggesting a quieter atmosphere. Given the hotel's premium pricing and positive reviews, it is considered very safe.",
+      "assigned_archetype": "luxury_romantic_escape",
+      "archetype_reasoning": "The Setai Miami Beach offers high-end amenities such as a spa, beach access, and a historic ambiance, making it ideal for couples seeking a luxurious and romantic getaway."
+    },
+    {
+      "id": "api_xotelo_miami_3",
+      "name": "Eden Roc Miami Beach",
+      "city": "Miami",
+      "base_nightly_price": 414,
+      "amenities": [
+        "Gym",
+        "Concierge",
+        "Room Service",
+        "Restaurant",
+        "Beach Access"
+      ],
+      "distance_to_center_km": 1.8,
+      "description": "Eden Roc Miami Beach is a luxury and business-friendly property located in Miami. Features include Gym, Concierge, Room Service. Perfect for travelers seeking quality accommodations.",
+      "reviews": [
+        "Decent stay for the price. No major complaints.",
+        "As expected. Luxury but could use some updates.",
+        "Good hotel overall. The luxury atmosphere was nice."
+      ],
+      "source": "xotelo",
+      "api_rating": 4.0,
+      "api_review_count": 1024,
+      "api_original": {
+        "name": "Eden Roc Miami Beach",
+        "key": "xotelo_miami_3",
+        "review_summary": {
+          "rating": 4.0,
+          "count": 1024
+        },
+        "price_min": 230,
+        "price_max": 598,
+        "amenities": [
+          "Gym",
+          "Concierge",
+          "Room Service",
+          "Restaurant",
+          "Beach Access"
+        ],
+        "mentions": [
+          "Luxury",
+          "Business-Friendly"
+        ],
+        "latitude": 25.767020990254178,
+        "longitude": -80.3717685172625,
+        "images": [
+          "https://example.com/hotel_3_img1.jpg",
+          "https://example.com/hotel_3_img2.jpg"
+        ]
+      },
+      "wifi_quality": 4,
+      "noise_level": 2,
+      "safety_score": 5,
+      "estimation_reasoning": "Eden Roc Miami Beach is a luxury hotel, typically offering good quality Wi-Fi as part of its amenities. The noise level is likely low due to its upscale nature and location, which is generally quieter despite being in a city. The high API rating and price point suggest a strong focus on safety and quality, leading to a high safety score.",
+      "assigned_archetype": "luxury_romantic_escape",
+      "archetype_reasoning": "Eden Roc Miami Beach offers luxury accommodations with high-end amenities and a focus on quality, making it ideal for couples seeking a romantic getaway."
+    },
+    {
+      "id": "api_xotelo_miami_4",
+      "name": "1 Hotel South Beach",
+      "city": "Miami",
+      "base_nightly_price": 298,
+      "amenities": [
+        "Bar",
+        "Concierge",
+        "Room Service",
+        "Spa"
+      ],
+      "distance_to_center_km": 3.5,
+      "description": "1 Hotel South Beach is a business-friendly and luxury property located in Miami. Features include Bar, Concierge, Room Service. Perfect for travelers seeking quality accommodations.",
+      "reviews": [
+        "Decent stay for the price. No major complaints.",
+        "Good hotel overall. The business-friendly atmosphere was nice.",
+        "As expected. Business-Friendly but could use some updates."
+      ],
+      "source": "xotelo",
+      "api_rating": 4.1,
+      "api_review_count": 264,
+      "api_original": {
+        "name": "1 Hotel South Beach",
+        "key": "xotelo_miami_4",
+        "review_summary": {
+          "rating": 4.1,
+          "count": 264
+        },
+        "price_min": 145,
+        "price_max": 452,
+        "amenities": [
+          "Bar",
+          "Concierge",
+          "Room Service",
+          "Spa"
+        ],
+        "mentions": [
+          "Business-Friendly",
+          "Luxury",
+          "Charming"
+        ],
+        "latitude": 25.270263883797274,
+        "longitude": -80.63680270629398,
+        "images": [
+          "https://example.com/hotel_4_img1.jpg",
+          "https://example.com/hotel_4_img2.jpg"
+        ]
+      },
+      "wifi_quality": 4,
+      "noise_level": 2,
+      "safety_score": 5,
+      "estimation_reasoning": "1 Hotel South Beach is a luxury property with a price point of $298/night, suggesting good quality amenities including likely strong wifi service. The hotel is located in a busy area of Miami, but its luxury status and business-friendly nature indicate a quieter atmosphere. The high API rating and luxury classification imply a very safe environment for guests.",
+      "assigned_archetype": "business_traveler_base",
+      "archetype_reasoning": "1 Hotel South Beach offers business-friendly amenities such as a concierge and room service, making it suitable for business travelers. Its luxury aspect and safety score further enhance its appeal to this demographic."
+    },
+    {
+      "id": "api_xotelo_miami_5",
+      "name": "W South Beach",
+      "city": "Miami",
+      "base_nightly_price": 424,
+      "amenities": [
+        "Room Service",
+        "Bar",
+        "WiFi",
+        "Parking"
+      ],
+      "distance_to_center_km": 0.5,
+      "description": "W South Beach is a family-friendly and historic property located in Miami. Features include Room Service, Bar, WiFi. Perfect for travelers seeking quality accommodations.",
+      "reviews": [
+        "Decent stay for the price. No major complaints.",
+        "As expected. Family-Friendly but could use some updates.",
+        "Good hotel overall. The family-friendly atmosphere was nice."
+      ],
+      "source": "xotelo",
+      "api_rating": 4.0,
+      "api_review_count": 1209,
+      "api_original": {
+        "name": "W South Beach",
+        "key": "xotelo_miami_5",
+        "review_summary": {
+          "rating": 4.0,
+          "count": 1209
+        },
+        "price_min": 271,
+        "price_max": 577,
+        "amenities": [
+          "Room Service",
+          "Bar",
+          "WiFi",
+          "Parking"
+        ],
+        "mentions": [
+          "Family-Friendly",
+          "Historic",
+          "Charming",
+          "Modern"
+        ],
+        "latitude": 25.820472956664965,
+        "longitude": -80.12008975977061,
+        "images": [
+          "https://example.com/hotel_5_img1.jpg",
+          "https://example.com/hotel_5_img2.jpg"
+        ]
+      },
+      "wifi_quality": 4,
+      "noise_level": 2,
+      "safety_score": 5,
+      "estimation_reasoning": "The hotel offers WiFi as an amenity, and given its price point and location in a popular area like South Beach, the WiFi quality is likely to be good. The noise level is estimated to be low due to the hotel's family-friendly nature and its historic property status, which often indicates a more tranquil environment. The high API rating and premium pricing suggest a strong emphasis on safety and quality, leading to a high safety score.",
+      "assigned_archetype": "family_resort",
+      "archetype_reasoning": "W South Beach is a family-friendly hotel with amenities that cater to families, such as room service and a safe environment, making it suitable for travelers with children."
+    },
+    {
+      "id": "hotel_001",
+      "name": "The Vintage Oasis",
+      "city": "Key West",
+      "base_nightly_price": 120,
+      "amenities": [
+        "WiFi",
+        "Pool",
+        "Garden",
+        "Breakfast",
+        "Beach Access"
+      ],
+      "distance_to_center_km": 1.0,
+      "wifi_quality": 4,
+      "noise_level": 2,
+      "safety_score": 5,
+      "description": "A charming vintage hotel with lush gardens and a serene pool area, just steps away from the beach. Perfect for couples and families alike.",
+      "reviews": [
+        "The gardens are beautiful, and the pool is so relaxing! Great for a family getaway.",
+        "Loved the vintage feel and proximity to the beach. Will definitely return!",
+        "Quiet atmosphere with great breakfast options. Perfect for our Key West vacation."
+      ],
+      "assigned_archetype": "budget_beach_stay",
+      "archetype_reasoning": "Affordable pricing with beach access and family-friendly amenities make it ideal for budget beach travelers."
+    },
+    {
+      "id": "hotel_002",
+      "name": "The Tech Loft",
+      "city": "Orlando",
+      "base_nightly_price": 250,
+      "amenities": [
+        "High-Speed WiFi",
+        "Smart Room Controls",
+        "24/7 Gym",
+        "Business Center",
+        "Meeting Rooms"
+      ],
+      "distance_to_center_km": 3.0,
+      "wifi_quality": 5,
+      "noise_level": 3,
+      "safety_score": 4,
+      "description": "A cutting-edge hotel designed for tech enthusiasts, offering smart rooms and high connectivity. Ideal for business travelers.",
+      "reviews": [
+        "The smart controls in the room are amazing! Perfect for tech lovers.",
+        "Business amenities and WiFi were top-notch. Great for meetings!",
+        "A bit noisy at times, but overall a fantastic experience."
+      ],
+      "assigned_archetype": "business_traveler_base",
+      "archetype_reasoning": "High WiFi quality, located near business districts, and equipped with meeting rooms fit this hotel perfectly for business travelers."
+    },
+    {
+      "id": "hotel_003",
+      "name": "Seaside Serenity",
+      "city": "Fort Lauderdale",
+      "base_nightly_price": 300,
+      "amenities": [
+        "Ocean View",
+        "Spa",
+        "Fine Dining",
+        "Pool",
+        "Private Beach"
+      ],
+      "distance_to_center_km": 10.0,
+      "wifi_quality": 4,
+      "noise_level": 2,
+      "safety_score": 5,
+      "description": "A luxurious escape with stunning ocean views and upscale amenities, perfect for romantic getaways.",
+      "reviews": [
+        "The perfect romantic getaway! The ocean view from our room was breathtaking.",
+        "Highly recommend the spa services. Truly a relaxing experience.",
+        "Fine dining was exquisite! Can't wait to come back."
+      ],
+      "assigned_archetype": "luxury_romantic_escape",
+      "archetype_reasoning": "High price point, intimate atmosphere, and upscale amenities make it an ideal romantic escape."
+    },
+    {
+      "id": "hotel_004",
+      "name": "Urban Explorer Inn",
+      "city": "Tampa",
+      "base_nightly_price": 90,
+      "amenities": [
+        "WiFi",
+        "Coffee Shop",
+        "City Tours",
+        "Parking",
+        "TV"
+      ],
+      "distance_to_center_km": 1.5,
+      "wifi_quality": 3,
+      "noise_level": 3,
+      "safety_score": 4,
+      "description": "A budget-friendly hotel located in the heart of Tampa, perfect for urban adventurers exploring the city.",
+      "reviews": [
+        "Great location for exploring Tampa! The city tours were a great touch.",
+        "Decent place for the price, but the WiFi could be better.",
+        "Comfortable stay, very convenient for accessing local spots."
+      ],
+      "assigned_archetype": "budget_urban_explorer",
+      "archetype_reasoning": "Low price and city center location make it ideal for urban explorers on a budget."
+    },
+    {
+      "id": "hotel_005",
+      "name": "Eco Haven Retreat",
+      "city": "Miami",
+      "base_nightly_price": 180,
+      "amenities": [
+        "Solar Panels",
+        "Organic Breakfast",
+        "Green Roof",
+        "Bicycle Rentals",
+        "WiFi"
+      ],
+      "distance_to_center_km": 4.0,
+      "wifi_quality": 4,
+      "noise_level": 2,
+      "safety_score": 4,
+      "description": "An eco-friendly hotel promoting sustainability with organic meals and a green environment.",
+      "reviews": [
+        "Loved the organic breakfast options! A great choice for eco-conscious travelers.",
+        "Very peaceful setting and friendly staff. Perfect for a relaxing getaway.",
+        "The bicycle rentals made exploring Miami easy and fun."
+      ],
+      "assigned_archetype": "eco_friendly_stay",
+      "archetype_reasoning": "Promotes sustainable practices with eco-friendly amenities, fitting the eco-friendly traveler archetype."
+    },
+    {
+      "id": "hotel_006",
+      "name": "The Party Pad",
+      "city": "Orlando",
+      "base_nightly_price": 150,
+      "amenities": [
+        "Bar",
+        "Live Music",
+        "Pool Party Events",
+        "WiFi",
+        "Club Access"
+      ],
+      "distance_to_center_km": 5.0,
+      "wifi_quality": 3,
+      "noise_level": 5,
+      "safety_score": 3,
+      "description": "A lively hotel with a vibrant nightlife atmosphere, perfect for those looking to party in Orlando.",
+      "reviews": [
+        "Best party hotel ever! The live music was fantastic.",
+        "If you're looking for a fun night out, this is the place to be.",
+        "The noise can be a bit much, but the atmosphere is worth it."
+      ],
+      "assigned_archetype": "party_nightlife_hotspot",
+      "archetype_reasoning": "High noise level and party-centric amenities make it a hotspot for nightlife lovers."
+    },
+    {
+      "id": "hotel_007",
+      "name": "Garden Hideaway",
+      "city": "Key West",
+      "base_nightly_price": 110,
+      "amenities": [
+        "WiFi",
+        "Pool",
+        "Nature Trails",
+        "Garden",
+        "Breakfast"
+      ],
+      "distance_to_center_km": 3.0,
+      "wifi_quality": 4,
+      "noise_level": 2,
+      "safety_score": 5,
+      "description": "A serene hotel surrounded by lush gardens and nature trails, ideal for those seeking a peaceful retreat.",
+      "reviews": [
+        "The gardens are stunning! A perfect spot for a relaxing vacation.",
+        "Quiet and beautiful, just what we needed. Would highly recommend.",
+        "Great breakfast and lovely atmosphere. Felt right at home."
+      ],
+      "assigned_archetype": "nature_retreat",
+      "archetype_reasoning": "Quiet surroundings and scenic nature trails align perfectly with a nature retreat archetype."
+    },
+    {
+      "id": "hotel_008",
+      "name": "The Family Haven",
+      "city": "Fort Lauderdale",
+      "base_nightly_price": 200,
+      "amenities": [
+        "Kid's Club",
+        "Pool",
+        "Family Rooms",
+        "WiFi",
+        "Free Parking"
+      ],
+      "distance_to_center_km": 2.0,
+      "wifi_quality": 3,
+      "noise_level": 2,
+      "safety_score": 5,
+      "description": "A family-oriented hotel offering a kid's club and various activities to keep everyone entertained.",
+      "reviews": [
+        "Perfect for families! Our kids loved the club activities.",
+        "Safe and fun environment for children. Will return for sure!",
+        "Good amenities for families, but could use better WiFi."
+      ],
+      "assigned_archetype": "family_resort",
+      "archetype_reasoning": "Family amenities and safety features make it an excellent choice for families, fitting the family resort archetype."
+    },
+    {
+      "id": "hotel_009",
+      "name": "Chic Urban Escape",
+      "city": "Miami",
+      "base_nightly_price": 220,
+      "amenities": [
+        "Rooftop Bar",
+        "WiFi",
+        "Fitness Center",
+        "Spa",
+        "Co-Working Space"
+      ],
+      "distance_to_center_km": 1.5,
+      "wifi_quality": 5,
+      "noise_level": 3,
+      "safety_score": 4,
+      "description": "A contemporary hotel in the heart of Miami with stylish decor and a rooftop bar offering breathtaking views.",
+      "reviews": [
+        "The rooftop bar is a must-visit! Stunning views and great drinks.",
+        "Stylish and modern, perfect for a city getaway. Loved it!",
+        "Very convenient location with great amenities. Highly recommend!"
+      ],
+      "assigned_archetype": "remote_work_hub",
+      "archetype_reasoning": "High WiFi quality, co-working space, and modern amenities make it ideal for remote workers."
+    },
+    {
+      "id": "hotel_010",
+      "name": "Sunset Retreat",
+      "city": "Tampa",
+      "base_nightly_price": 160,
+      "amenities": [
+        "WiFi",
+        "Pool",
+        "Sunset Viewing Deck",
+        "BBQ Area",
+        "Nature Trails"
+      ],
+      "distance_to_center_km": 8.0,
+      "wifi_quality": 4,
+      "noise_level": 1,
+      "safety_score": 4,
+      "description": "A tranquil retreat located away from the hustle and bustle, perfect for enjoying nature and sunsets.",
+      "reviews": [
+        "So peaceful! The sunset viewing deck was the highlight of our stay.",
+        "Great for nature lovers, very quiet and serene.",
+        "The BBQ area was a fun addition to our stay. Will come back!"
+      ],
+      "assigned_archetype": "nature_retreat",
+      "archetype_reasoning": "Quiet location and scenic features align well with the nature retreat archetype."
+    }
+  ],
+  "metadata": {
+    "total": 15,
+    "api_fetched": 5,
+    "generated": 10,
+    "api_sources": [
+      "xotelo"
+    ],
+    "city": "Miami",
+    "timestamp": "2025-11-29T18:16:38.345158"
+  }
+}
